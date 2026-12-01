@@ -14,6 +14,9 @@
 | [natural-writer](skills/natural-writer/SKILL.md) | 自行整合改编的中英文写作和润色技能，附上游许可与示例 |
 | [wechat-article-kit](skills/wechat-article-kit/SKILL.md) | 制作可离线阅读和复制的公众号 HTML、独立横版封面，支持纯文字和图文 |
 | [construction-animation](skills/construction-animation/SKILL.md) | 用 Blender 制作或接续施工动画，核对分镜、配音语速、字幕与成片交付 |
+| [eredge-web-style](skills/eredge-web-style/SKILL.md) | 统一界面设计入口，按网页、WebView、Office 宿主或原生窗口选择规范 |
+| [eredge-large-ui](skills/eredge-large-ui/SKILL.md) | 设计与审查目录、搜索、表格和明细联动的密集工作区 |
+| [eredge-native-ui](skills/eredge-native-ui/SKILL.md) | 设计与审查易睿捷造价 WPF 窗口、大眼夹计时器和启动器等 Windows 原生界面 |
 
 ## 安装
 
@@ -24,6 +27,8 @@
 ```
 
 安装其他技能时，将链接末尾改为上表中的技能名。各技能可独立安装，不要求装全套。
+
+三份界面设计技能均附易睿捷造价 WPF 界面规范。做清单、定额、单价分析窗口，或同一桌面端的小型设置和编辑弹窗，可直接安装 `eredge-native-ui`。做多区联动的网页工作台选 `eredge-large-ui`，从多个宿主中判断该用哪份规范时选 `eredge-web-style`。
 
 也可下载仓库，将需要的 `skills/<技能名>` 整个文件夹复制到自己的 `~/.codex/skills/`。安装后从下轮对话开始使用。目标目录已有同名 Skill 时，先备份并保留个人修改。
 
