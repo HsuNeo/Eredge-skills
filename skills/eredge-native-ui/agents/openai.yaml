@@ -1,0 +1,3 @@
+interface:
+  display_name: "本地程序界面规范"
+  short_description: "设计与审查易睿捷造价 WPF 大小窗口及大眼夹计时器、启动器界面"

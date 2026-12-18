@@ -1,0 +1,4 @@
+interface:
+  display_name: "大型界面开发要求"
+  short_description: "设计与审查造价 WPF 工作台、大型 WebView 及任务窗格的表格和交互"
+  default_prompt: "使用 $eredge-large-ui 按已定稿的桌面工作台风格开发这个大型界面。"
