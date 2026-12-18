@@ -12,6 +12,7 @@
 | [tender-bid-analysis](skills/tender-bid-analysis/SKILL.md) | 从招标文件提取投标条件、关键期限、资料清单和废标风险 |
 | [generate-training-outline](skills/generate-training-outline/SKILL.md) | 按原格式编排和调整培训大纲，含可指定工作簿的只读检索脚本 |
 | [natural-writer](skills/natural-writer/SKILL.md) | 自行整合改编的中英文写作和润色技能，附上游许可与示例 |
+| [eredge-icons](skills/eredge-icons/SKILL.md) | 为易睿捷微信小程序的菜单、按钮和底部页签选用共享业务图标，说明补绘和验收方法。使用时需项目已有图标资源或由使用者提供图标包。 |
 | [wechat-article-kit](skills/wechat-article-kit/SKILL.md) | 制作可离线阅读和复制的公众号 HTML、独立横版封面，支持纯文字和图文 |
 | [construction-animation](skills/construction-animation/SKILL.md) | 用 Blender 制作或接续施工动画，核对分镜、配音语速、字幕与成片交付 |
 | [eredge-web-style](skills/eredge-web-style/SKILL.md) | 统一界面设计入口，按网页、WebView、Office 宿主或原生窗口选择规范 |
