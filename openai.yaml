@@ -1,0 +1,4 @@
+interface:
+  display_name: "亮哥作品发布"
+  short_description: "用 Skydive 在四平台上传视频、设置双比例封面与合集并核对定时发布"
+  default_prompt: "使用 $social-video-publish 通过 Skydive 将指定成片按要求发布到目标平台，核对封面、话题、合集、时间和实际状态。"
