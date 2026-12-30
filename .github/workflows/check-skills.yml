@@ -9,6 +9,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          clean: false
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -20,6 +22,8 @@ jobs:
     runs-on: windows-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          clean: false
       - name: Windows PowerShell 5.1
         shell: powershell
         run: .\skills\total-commander-config\scripts\Test-TcConfig.SelfTest.ps1
